@@ -1,3 +1,2 @@
 Welcome to the RewardsPro wiki!
-
-![](..img/4.jpg)
+![](https://github.com/DNimdis/RewardsPro/blob/master/public/img/4.jpg)
