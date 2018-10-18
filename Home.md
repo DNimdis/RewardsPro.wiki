@@ -1,1 +1,3 @@
-![](..img/4.jpg)Welcome to the RewardsPro wiki!
+Welcome to the RewardsPro wiki!
+
+![](..img/4.jpg)
