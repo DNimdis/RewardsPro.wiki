@@ -20,3 +20,4 @@ Capturas:
 ![imagen de entrada](https://github.com/DNimdis/RewardsPro/blob/master/public/img/imgWIKI/Captura.PNG)
 ![Entrada](https://github.com/DNimdis/RewardsPro/blob/master/public/img/imgWIKI/Captura2.PNG)
 ![menu lateral](https://github.com/DNimdis/RewardsPro/blob/master/public/img/imgWIKI/Captura3.PNG)
+![panel de usuario](https://github.com/DNimdis/RewardsPro/blob/master/public/img/imgWIKI/panelUsuario.png)
