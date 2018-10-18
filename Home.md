@@ -22,3 +22,8 @@ Screenshot Frond Office :
 ![menu lateral](https://github.com/DNimdis/RewardsPro/blob/master/public/img/imgWIKI/Captura3.PNG)
 ![panel de usuario](https://github.com/DNimdis/RewardsPro/blob/master/public/img/imgWIKI/panelUsuario.png)
 ![Registro de factura](https://github.com/DNimdis/RewardsPro/blob/master/public/img/imgWIKI/Registrofactura.png)
+
+Screenshot Back Office :
+
+![Promociones registradas](https://github.com/DNimdis/RewardsPro/blob/master/public/img/imgWIKI/admin/Captura.PNG)
+![Registro de promociones](https://github.com/DNimdis/RewardsPro/blob/master/public/img/imgWIKI/admin/Captura2.PNG)
