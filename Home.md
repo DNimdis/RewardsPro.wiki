@@ -15,9 +15,10 @@ Esta plataforma asegura que las factura proporcionadas por el mayorista o el dis
 
 Y para asegura la experiencia de usuario, esta plataforma utiliza Materialize que es un marco de diseño que utiliza las utimas practicas de material design.
 
-Capturas:
+Screenshot Frond Office :
 
 ![imagen de entrada](https://github.com/DNimdis/RewardsPro/blob/master/public/img/imgWIKI/Captura.PNG)
 ![Entrada](https://github.com/DNimdis/RewardsPro/blob/master/public/img/imgWIKI/Captura2.PNG)
 ![menu lateral](https://github.com/DNimdis/RewardsPro/blob/master/public/img/imgWIKI/Captura3.PNG)
 ![panel de usuario](https://github.com/DNimdis/RewardsPro/blob/master/public/img/imgWIKI/panelUsuario.png)
+![Registro de factura](https://github.com/DNimdis/RewardsPro/blob/master/public/img/imgWIKI/Registrofactura.png)
